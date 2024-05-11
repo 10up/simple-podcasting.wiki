@@ -309,8 +309,25 @@ the "Create" button should be in enable state once all the required fields are f
 
 **Expected Results:**
 
-1. Button should be clickable and should be redirected to http://localhost/Newwpsite/wp-admin/post-new.php page.
+Button should be clickable and should be redirected to http://localhost/Newwpsite/wp-admin/edit-tags.php?taxonomy=podcasting_podcasts&podcasts=true 
 
+---
+
+ ###  Get Started With Podcasting screen > Well Done > Here Link
+
+**Test steps:**
+ 
+1. Active plugin by clicking on "Activate plugin" button.
+2. Redirect to Onboarding screen and you can see create button. 
+3. Fill all required filed with valid data. 
+4. Click on "Create" button. 
+5. It redirects on "Well Done" page.
+6. Click on  "Here" link. 
+
+**Expected Results:**
+
+1. ""Here"" link should be clickable.
+2. Admin should be able to edit ""Show detail"" by ""Here"" link.
 
 
 
