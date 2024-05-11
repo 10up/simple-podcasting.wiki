@@ -24,4 +24,24 @@ The zip file should successfully upload to the WP test site.
 **Expected Results:**
 
 1. No activation errors or conflicts with other plugins should be displayed. 
-2. "Podcasts"" option should be displayed on left navigation bar. "
+2. Podcasts"" option should be displayed on left navigation bar.
+
+---
+
+### Ensure that "Get Started With Podcasting screen is listed with all required fields.
+
+**Test steps:**
+
+1. After successful installation of the plugin, it redirects to the “Get Started with Podcasting” screen once you click on the “Activate Plugin” button.
+2. Verify that the plugin allows user to input all required fields to set up the podcasting screen.
+
+**Expected Results:**
+
+1. Verify that all the required fields should be listed with asterisk mark. 
+2. Verify that error message should be displayed for invalid data for any fields.
+3. Verify that If we leave any required field blank then notification message should be displayed. 
+4. Verify that the field should be accessible by keyboard. 
+
+---
+
+
