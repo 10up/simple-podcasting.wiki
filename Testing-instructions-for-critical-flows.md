@@ -24,4 +24,4 @@ The zip file should successfully upload to the WP test site.
 **Expected Results:**
 
 1. No activation errors or conflicts with other plugins should be displayed. 
-2. ""Podcasts"" option should be displayed on left navigation bar. "
+2. "Podcasts"" option should be displayed on left navigation bar. "
