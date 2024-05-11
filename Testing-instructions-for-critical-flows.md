@@ -13,4 +13,15 @@ The zip file should successfully upload to the WP test site.
 
 
 ---
+### Ensure the seamless installation and activation of the Simple Podcasting plugin. 
 
+**Test steps:**
+
+1. Install the Simple Podcasting plugin from the WordPress repository.
+2. Activate the plugin.
+3. Verify that there are no activation errors or conflicts with other plugins."
+
+**Expected Results:**
+
+1. No activation errors or conflicts with other plugins should be displayed. 
+2. ""Podcasts"" option should be displayed on left navigation bar. "
