@@ -15,13 +15,13 @@
 | Backend  |Cover Image | Get Started With Podcasting > Cover Image|[Refer](https://github.com/10up/simple-podcasting/wiki/Testing-instructions-for-critical-flows#get-started-with-podcasting--cover-image)     
 | Backend  | Podcast Category |Get Started With Podcasting > Podcast Category |[Refer]()   |      |
 | Backend  | | |[Refer](https://github.com/10up/simple-podcasting/wiki/Testing-instructions-for-critical-flows#get-started-with-podcasting--podcast-category)   |      |
-| Backend  | Create button |Get Started With Podcasting screen > Create button |[Refer](https://github.com/10up/simple-podcasting/wiki/Testing-instructions-for-critical-flows#get-started-with-podcasting-screen--create-button)   |      |
-| Backend  | Well Done Page |Get Started With Podcasting screen > Well Done |[Refer](https://github.com/10up/simple-podcasting/wiki/Testing-instructions-for-critical-flows#get-started-with-podcasting-screen--well-done)   |      |
-| Backend  |Create a new post button |Get Started With Podcasting screen > Well Done > Create a new post button |[Refer](https://github.com/10up/simple-podcasting/wiki/Testing-instructions-for-critical-flows#get-started-with-podcasting-screen--well-done---create-a-new-post-button)   |      |
+| Backend  | Create button |Get Started With Podcasting screen > Create button |[Refer](https://github.com/10up/simple-podcasting/wiki/Testing-instructions-for-critical-flows#get-started-with-podcasting-screen--create-button)
+| Backend  | Well Done Page |Get Started With Podcasting screen > Well Done |[Refer](https://github.com/10up/simple-podcasting/wiki/Testing-instructions-for-critical-flows#get-started-with-podcasting-screen--well-done)
+| Backend  |Create a new post button |Get Started With Podcasting screen > Well Done > Create a new post button |[Refer](https://github.com/10up/simple-podcasting/wiki/Testing-instructions-for-critical-flows#get-started-with-podcasting-screen--well-done---create-a-new-post-button)
 | Backend  |Create another show | Get Started With Podcasting screen > Well Done > Create another show
- |[Refer](https://github.com/10up/simple-podcasting/wiki/Testing-instructions-for-critical-flows#get-started-with-podcasting-screen--well-done--create-another-show)   |      |
+ |[Refer](https://github.com/10up/simple-podcasting/wiki/Testing-instructions-for-critical-flows#get-started-with-podcasting-screen--well-done--create-another-show)
 | Backend  |Well Done > Here Link | Get Started With Podcasting screen > Well Done > Here Link
- |[Refer](https://github.com/10up/simple-podcasting/wiki/Testing-instructions-for-critical-flows#get-started-with-podcasting-screen--well-done--here-link)   |      |
+ |[Refer](https://github.com/10up/simple-podcasting/wiki/Testing-instructions-for-critical-flows#get-started-with-podcasting-screen--well-done--here-link)
 
 
 
