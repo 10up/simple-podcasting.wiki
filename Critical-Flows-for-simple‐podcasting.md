@@ -9,13 +9,13 @@
 | Backend  |Deactivate| Deactivate the Simple podcast plugin. | [Refer](https://github.com/10up/simple-podcasting/wiki/Testing-instructions-for-critical-flows#deactivate-the-simple-podcast-plugin-1)   |      |
 | Backend  | Add New Podcast | Podcasts > Add new podcast > Podcast name | [Refer](https://github.com/10up/simple-podcasting/wiki/Testing-instructions-for-critical-flows#podcasts--add-new-podcast--podcast-name)   |      |
 | Backend  | Add New Podcast Slug | Podcasts > Add new podcast > Slug |[Refer](https://github.com/10up/ads-txt/wiki/Testing-Instructions-for-Critical-Flows#performance)   |      |
-| Backend  | Subtitle |Podcasts > Add new podcast > Subtitle |[Refer](https://github.com/10up/simple-podcasting/wiki/Testing-instructions-for-critical-flows#podcasts--add-new-podcast--subtitle)   |      |
+| Backend  | Subtitle |Podcasts > Add new podcast > Subtitle |[Refer](https://github.com/10up/simple-podcasting/wiki/Testing-instructions-for-critical-flows#podcasts--add-new-podcast--subtitle)   |
 | Backend  |Podcast Artist / Author name | Podcasts > Add new podcast > Podcast Artist / Author name
- |[Refer](https://github.com/10up/simple-podcasting/wiki/Testing-instructions-for-critical-flows#podcasts--add-new-podcast--podcast-artist--author-name)   |      |
+ |[Refer](https://github.com/10up/simple-podcasting/wiki/Testing-instructions-for-critical-flows#podcasts--add-new-podcast--podcast-artist--author-name)   |
 | Backend  |Podcast Summary | Get Started With Podcasting > Podcast Summary
- |[Refer](https://github.com/10up/simple-podcasting/wiki/Testing-instructions-for-critical-flows#get-started-with-podcasting--podcast-summary)   |      |
+ |[Refer](https://github.com/10up/simple-podcasting/wiki/Testing-instructions-for-critical-flows#get-started-with-podcasting--podcast-summary)   |
 | Backend  |Cover Image | Get Started With Podcasting > Cover Image
- |[Refer](https://github.com/10up/simple-podcasting/wiki/Testing-instructions-for-critical-flows#get-started-with-podcasting--cover-image)   |      |
+ |[Refer](https://github.com/10up/simple-podcasting/wiki/Testing-instructions-for-critical-flows#get-started-with-podcasting--cover-image)   |      
 | Backend  | | |[Refer]()   |      |
 | Backend  | | |[Refer]()   |      |
 | Backend  | | |[Refer]()   |      |
