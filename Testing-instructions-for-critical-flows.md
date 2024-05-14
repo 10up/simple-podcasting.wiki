@@ -326,8 +326,8 @@ Button should be clickable and should be redirected to http://localhost/Newwpsit
 
 **Expected Results:**
 
-1. ""Here"" link should be clickable.
-2. Admin should be able to edit ""Show detail"" by ""Here"" link.
+1. "Here" link should be clickable.
+2. Admin should be able to edit "Show detail" by "Here" link.
 
 
 
